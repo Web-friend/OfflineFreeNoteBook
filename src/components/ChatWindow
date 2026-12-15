@@ -1,0 +1,13 @@
+use dioxus::prelude::*;
+
+
+#[component]
+
+pub fn ChatWindow() -> Element {
+    rsx! {
+        div {
+            class: "rounded-lg bg-white shadow-md p-4 max-w-md mx-auto h-screen overflow-y-auto",
+            h2 { class: "text-xl font-semibold mb-4", "{Session Name}" }
+        }
+    }
+}
