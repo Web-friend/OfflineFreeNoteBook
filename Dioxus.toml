@@ -1,4 +1,15 @@
 [application]
+android_main_activity = "android/MainActivity.kt"
+# llama.cpp 0.1.161 calls posix_madvise, which Android only exposes from
+# API 23, and the NDK clang wrappers must agree with this level. 28 is the
+# level `llama-cpp-sys-2` itself defaults to; lowering it breaks the build.
+android_min_sdk_version = 28
+
+[android]
+min_sdk = 28
+
+[android.permissions]
+"android.permission.INTERNET" = { description = "Download the on-device GGUF model on first use, then run fully offline." }
 
 [web.app]
 

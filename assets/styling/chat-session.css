@@ -466,6 +466,60 @@
     background: currentColor;
 }
 
+.model-setup-card {
+    width: 100%;
+    max-width: 480px;
+    box-sizing: border-box;
+    align-self: center;
+    margin: auto;
+    padding: 18px;
+    border: 1px solid rgb(217 148 235 / 28%);
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgb(175 104 197 / 12%), rgb(71 49 77 / 16%));
+}
+
+.model-setup-card h2 {
+    margin-top: 8px;
+    color: #f5eff7;
+    font-size: 19px;
+    letter-spacing: -0.02em;
+}
+
+.model-setup-card p {
+    margin-top: 8px;
+    color: #b6afb8;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.model-import-button {
+    min-height: 40px;
+    margin-top: 14px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 999px;
+    background: #d985e9;
+    color: #241a26;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.model-import-button:disabled {
+    opacity: 0.65;
+    cursor: wait;
+}
+
+.model-import-status {
+    min-height: 14px;
+    color: #c4a676;
+}
+
+.inference-error {
+    color: #efa2a2;
+}
+
 .resources-panel {
     width: 100%;
     overflow-y: auto;
